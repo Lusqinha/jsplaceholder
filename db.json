@@ -1,0 +1,23 @@
+{
+  "photos": [
+    { "albumId": 1, "id": 1, "title": "Lago ao amanhecer", "url": "https://picsum.photos/id/1015/960/640", "thumbnailUrl": "https://picsum.photos/id/1015/200/200" },
+    { "albumId": 1, "id": 2, "title": "Floresta cerrada", "url": "https://picsum.photos/id/1011/960/640", "thumbnailUrl": "https://picsum.photos/id/1011/200/200" },
+    { "albumId": 1, "id": 3, "title": "Montanhas frias", "url": "https://picsum.photos/id/1016/960/640", "thumbnailUrl": "https://picsum.photos/id/1016/200/200" },
+
+    { "albumId": 2, "id": 4, "title": "Cidade à noite", "url": "https://picsum.photos/id/1010/960/640", "thumbnailUrl": "https://picsum.photos/id/1010/200/200" },
+    { "albumId": 2, "id": 5, "title": "Céu nublado", "url": "https://picsum.photos/id/1003/960/640", "thumbnailUrl": "https://picsum.photos/id/1003/200/200" },
+    { "albumId": 2, "id": 6, "title": "Costa rochosa", "url": "https://picsum.photos/id/1005/960/640", "thumbnailUrl": "https://picsum.photos/id/1005/200/200" },
+
+    { "albumId": 3, "id": 7, "title": "Deserto dourado", "url": "https://picsum.photos/id/1006/960/640", "thumbnailUrl": "https://picsum.photos/id/1006/200/200" },
+    { "albumId": 3, "id": 8, "title": "Neve e pinheiros", "url": "https://picsum.photos/id/1008/960/640", "thumbnailUrl": "https://picsum.photos/id/1008/200/200" },
+    { "albumId": 3, "id": 9, "title": "Pico nevado", "url": "https://picsum.photos/id/1020/960/640", "thumbnailUrl": "https://picsum.photos/id/1020/200/200" },
+
+    { "albumId": 4, "id": 10, "title": "Praia serena", "url": "https://picsum.photos/id/1024/960/640", "thumbnailUrl": "https://picsum.photos/id/1024/200/200" },
+    { "albumId": 4, "id": 11, "title": "Vale ao entardecer", "url": "https://picsum.photos/id/1012/960/640", "thumbnailUrl": "https://picsum.photos/id/1012/200/200" },
+    { "albumId": 4, "id": 12, "title": "Trilha sob as árvores", "url": "https://picsum.photos/id/1013/960/640", "thumbnailUrl": "https://picsum.photos/id/1013/200/200" },
+
+    { "albumId": 5, "id": 13, "title": "Cascata escondida", "url": "https://picsum.photos/id/1018/960/640", "thumbnailUrl": "https://picsum.photos/id/1018/200/200" },
+    { "albumId": 5, "id": 14, "title": "Campo florido", "url": "https://picsum.photos/id/1021/960/640", "thumbnailUrl": "https://picsum.photos/id/1021/200/200" },
+    { "albumId": 5, "id": 15, "title": "Penhascos ao mar", "url": "https://picsum.photos/id/1025/960/640", "thumbnailUrl": "https://picsum.photos/id/1025/200/200" }
+  ]
+}
